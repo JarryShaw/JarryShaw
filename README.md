@@ -13,11 +13,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://wakatime.com/jarryshaw">
     <img src="https://github-readme-stats.vercel.app/api?username=jarryshaw&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <strong>
